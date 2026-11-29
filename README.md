@@ -4,9 +4,9 @@
 
 1,000 real .me one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [92,342 names on .me](https://unique.domains/tld/me); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [92,383 names on .me](https://unique.domains/tld/me); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-46,137 one-word .me names are free to register today, from $1.81 the first year at Dynadot. Renewal there $16.89, nine times the first year. 89 .me sales in the last 12 months, median $595.
+46,196 one-word .me names are free to register today, from $1.52 the first year at Porkbun. Renewal there $17.27, eleven times the first year. 89 .me sales in the last 12 months, median $595.
 
 Live page: [unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=top_tld_page)
 
@@ -34,7 +34,7 @@ The first 20 rows of the file, in the file's order.
 | -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | crepier.me     | available | $14.99         | $29.99        | high           | low    | 7      |
 | indifferent.me | available | $16.56         | $16.56        | high           | low    | 11     |
-| panpsychism.me | available | $9.99          | $19.99        | high           | high   | 11     |
+| panpsychism.me | available | $8.70          | $15.53        | high           | high   | 11     |
 | seaport.me     | resell    | —              | —             | high           | low    | 7      |
 | recoupment.me  | available | —              | —             | high           | low    | 10     |
 | marbled.me     | available | $9.99          | $19.99        | high           | low    | 7      |
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 26,706 names in the live list today.
+- The files hold 1,000 rows of the 26,799 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
