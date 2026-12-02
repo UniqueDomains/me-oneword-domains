@@ -4,9 +4,9 @@
 
 1,000 real .me one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [94,156 names on .me](https://unique.domains/tld/me); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [96,402 names on .me](https://unique.domains/tld/me); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-46,823 one-word .me names are free to register today, from $1.52 the first year at Porkbun. Renewal there $17.27, eleven times the first year. 89 .me sales in the last 12 months, median $595.
+48,562 one-word .me names are free to register today, from $1.52 the first year at Porkbun. Renewal there $17.27, eleven times the first year. 89 .me sales in the last 12 months, median $595.
 
 Live page: [unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=top_tld_page)
 
@@ -34,24 +34,24 @@ The first 20 rows of the file, in the file's order.
 | -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | crepier.me     | available | $14.99         | $29.99        | high           | low    | 7      |
 | indifferent.me | available | $16.56         | $16.56        | high           | low    | 11     |
+| nerine.me      | available | $1.99          | $19.99        | high           | low    | 6      |
 | panpsychism.me | available | $8.70          | $15.53        | high           | high   | 11     |
 | seaport.me     | resell    | —              | —             | high           | low    | 7      |
-| recoupment.me  | available | —              | —             | high           | low    | 10     |
+| recoupment.me  | available | $8.70          | $15.53        | high           | low    | 10     |
 | marbled.me     | available | $9.99          | $19.99        | high           | low    | 7      |
 | dovishness.me  | available | —              | —             | high           | high   | 10     |
 | undp.me        | available | $8.70          | $15.53        | high           | medium | 4      |
 | tassels.me     | available | $16.56         | $16.56        | medium         | low    | 7      |
-| gramarye.me    | available | —              | —             | high           | high   | 8      |
+| gramarye.me    | available | $8.70          | $15.53        | high           | low    | 8      |
 | columbine.me   | available | $9.99          | $19.99        | high           | low    | 9      |
 | same.me        | resell    | —              | —             | high           | low    | 4      |
 | untoothed.me   | available | $10.98         | $23.98        | medium         | low    | 9      |
 | robinsonade.me | available | $8.70          | $15.53        | high           | low    | 11     |
-| judder.me      | available | $9.99          | $19.99        | high           | high   | 6      |
+| judder.me      | available | $8.70          | $15.53        | high           | low    | 6      |
 | playground.me  | resell    | —              | —             | high           | low    | 10     |
 | rejoicing.me   | available | $8.70          | $15.53        | high           | low    | 9      |
 | canoeing.me    | available | $9.99          | $19.99        | high           | low    | 8      |
 | rectopexy.me   | available | $10.98         | $23.98        | high           | low    | 9      |
-| atwt.me        | available | —              | —             | high           | high   | 4      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 30,283 names in the live list today.
+- The files hold 1,000 rows of the 33,015 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
