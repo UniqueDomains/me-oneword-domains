@@ -1,22 +1,22 @@
-# 54,282 Available One-Word .me Domains
+# 56,785 Available One-Word .me Domains
 
-54,282 one-word .me names are free to register today, from $2.48 the first year at Namecheap. Renewal there $23.98, ten times the first year. 89 .me sales in the last 12 months, median $595.
+56,785 one-word .me names are free to register today. Cheapest first year $8.70 at Spaceship, renewal $15.53 there. 90 .me sales in the last 12 months, median $595.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 54,282 names at unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/me-oneword-domains/stargazers)
+**[See all 56,785 names at unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/me-oneword-domains/stargazers)
 
 **How many one-word .me domains are still available?**
 
-54,282 of the 102,954 .me names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+56,785 of the 105,712 .me names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .me domain cost?**
 
-Namecheap is the cheapest first year today at $2.48, and renews at $23.98.
+Spaceship is the cheapest first year today at $8.70, and renews at $15.53.
 
 **What do .me domains sell for?**
 
-89 .me sales in the last 12 months, median $595.
+90 .me sales in the last 12 months, median $595.
 
 ## Download
 
@@ -40,6 +40,7 @@ The first 20 names of the file in alphabetical order.
 
 | domain             | status    | purchase_price | renewal_price | demand | length |
 | ------------------ | --------- | -------------- | ------------- | ------ | ------ |
+| aada.me            | resell    | —              | —             | low    | 4      |
 | aag.me             | resell    | —              | —             | low    | 3      |
 | abassi.me          | available | $8.70          | $15.53        | low    | 6      |
 | abbreviator.me     | available | $1.99          | $19.99        | low    | 11     |
@@ -53,7 +54,6 @@ The first 20 names of the file in alphabetical order.
 | acidify.me         | available | $8.70          | $15.53        | low    | 7      |
 | actrice.me         | available | $16.56         | $16.56        | low    | 7      |
 | actuators.me       | available | —              | —             | low    | 9      |
-| adapter.me         | resell    | —              | —             | low    | 7      |
 | adenous.me         | available | —              | —             | high   | 7      |
 | adhd.me            | resell    | —              | —             | low    | 4      |
 | adonize.me         | available | $8.70          | $15.53        | low    | 7      |
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 39,960 names in the live list today.
+- The files hold 1,000 rows of the 43,661 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=related_tld_page)
