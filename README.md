@@ -1,14 +1,14 @@
-# 96,529 Available One-Word .me Domains
+# 98,895 Available One-Word .me Domains
 
-96,529 one-word .me names are free to register today. Cheapest first year $8.70 at Spaceship, renewal $15.53 there. 88 .me sales in the last 12 months, median $560.
+98,895 one-word .me names are free to register today. Cheapest first year $8.70 at Spaceship, renewal $15.53 there. 88 .me sales in the last 12 months, median $560.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 96,529 names at unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.json) • [.com list (15,279 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (80,853 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/me-oneword-domains/stargazers)
+**[See all 98,895 names at unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.json) • [.com list (15,817 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (82,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,304)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/me-oneword-domains/stargazers)
 
 **How many one-word .me domains are still available?**
 
-96,529 of the 148,387 .me names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+98,895 of the 150,919 .me names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .me domain cost?**
 
@@ -38,28 +38,28 @@ Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-
 
 The first 20 names of the file in alphabetical order.
 
-| domain           | status    | purchase_price | renewal_price | demand | length |
-| ---------------- | --------- | -------------- | ------------- | ------ | ------ |
-| aag.me           | resell    | —              | —             | low    | 3      |
-| abassi.me        | available | $8.70          | $15.53        | low    | 6      |
-| abaton.me        | resell    | —              | —             | low    | 6      |
-| abbreviator.me   | available | $1.99          | $19.99        | low    | 11     |
-| aberrant.me      | available | $16.56         | $16.56        | low    | 8      |
-| abortificant.me  | available | $9.99          | $19.99        | low    | 12     |
-| absolutists.me   | available | $9.02          | $16.54        | low    | 11     |
-| absorbency.me    | available | $16.56         | $16.56        | low    | 10     |
-| aburden.me       | available | $16.56         | $16.56        | low    | 7      |
-| acclaimers.me    | available | $8.70          | $15.53        | low    | 10     |
-| accourt.me       | available | $8.70          | $15.53        | low    | 7      |
-| accrued.me       | available | $8.70          | $15.53        | low    | 7      |
-| acetamid.me      | available | $8.70          | $15.53        | low    | 8      |
-| achievability.me | available | $8.70          | $15.53        | low    | 13     |
-| actrice.me       | available | $16.56         | $16.56        | low    | 7      |
-| adenous.me       | available | —              | —             | high   | 7      |
-| adhd.me          | resell    | —              | —             | medium | 4      |
-| adhesin.me       | available | $16.56         | $16.56        | low    | 7      |
-| administerer.me  | available | $8.70          | $15.53        | low    | 12     |
-| adonize.me       | available | $8.70          | $15.53        | low    | 7      |
+| domain          | status    | purchase_price | renewal_price | demand | length |
+| --------------- | --------- | -------------- | ------------- | ------ | ------ |
+| aag.me          | resell    | —              | —             | low    | 3      |
+| abassi.me       | available | $8.70          | $15.53        | low    | 6      |
+| abaton.me       | resell    | —              | —             | low    | 6      |
+| abbreviator.me  | available | $1.99          | $19.99        | low    | 11     |
+| aberrant.me     | available | $16.56         | $16.56        | low    | 8      |
+| abortificant.me | available | $9.99          | $19.99        | low    | 12     |
+| absolutists.me  | available | $9.02          | $16.54        | low    | 11     |
+| absorbency.me   | available | $16.56         | $16.56        | low    | 10     |
+| aburden.me      | available | $16.56         | $16.56        | low    | 7      |
+| acclaimers.me   | available | $8.70          | $15.53        | low    | 10     |
+| accourt.me      | available | $8.70          | $15.53        | low    | 7      |
+| acephalan.me    | available | $10.98         | $23.98        | low    | 9      |
+| acetamid.me     | available | $8.70          | $15.53        | low    | 8      |
+| actrice.me      | available | $16.56         | $16.56        | low    | 7      |
+| adenous.me      | available | —              | —             | high   | 7      |
+| adhd.me         | resell    | —              | —             | medium | 4      |
+| adhesin.me      | available | $16.56         | $16.56        | low    | 7      |
+| administerer.me | available | $8.70          | $15.53        | low    | 12     |
+| adonize.me      | available | $8.70          | $15.53        | low    | 7      |
+| advantaged.me   | available | $16.56         | $16.56        | low    | 10     |
 
 ## What is in the data
 
