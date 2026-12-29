@@ -1,14 +1,14 @@
-# 123,998 Available One-Word .me Domains
+# 127,518 Available One-Word .me Domains
 
-123,998 one-word .me names are free to register today. Cheapest first year $8.70 at Spaceship, renewal $15.53 there. 85 .me sales in the last 12 months, median $595.
+127,518 one-word .me names are free to register today. Cheapest first year $8.70 at Spaceship, renewal $15.53 there. 84 .me sales in the last 12 months, median $595.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 123,998 names at unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.json) • [.com list (24,638 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (106,074 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,891)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/me-oneword-domains/stargazers)
+**[See all 127,518 names at unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.json) • [.com list (25,489 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,414 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/me-oneword-domains/stargazers)
 
 **How many one-word .me domains are still available?**
 
-123,998 of the 177,513 .me names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+127,518 of the 181,368 .me names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .me domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $8.70, and renews at $15.53.
 
 **What do .me domains sell for?**
 
-85 .me sales in the last 12 months, median $595.
+84 .me sales in the last 12 months, median $595.
 
 ## Download
 
@@ -55,11 +55,11 @@ The first 20 names of the file in alphabetical order.
 | adhd.me            | resell    | —              | —             | medium | 4      |
 | adhesin.me         | available | $16.56         | $16.56        | low    | 7      |
 | administerer.me    | available | $8.70          | $15.53        | low    | 12     |
-| adonize.me         | available | $8.70          | $15.53        | low    | 7      |
 | adventurousness.me | available | $1.79          | $16.72        | low    | 15     |
 | adverticle.me      | available | $9.99          | $19.99        | low    | 10     |
 | affixation.me      | available | $10.98         | $23.98        | low    | 10     |
 | afterevent.me      | available | $9.99          | $19.99        | low    | 10     |
+| agenise.me         | available | $9.99          | $19.99        | low    | 7      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 89,937 names in the live list.
+- The files hold 1,000 rows of the 109,382 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
