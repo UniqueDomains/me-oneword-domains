@@ -1,14 +1,14 @@
-# 128,116 Available One-Word .me Domains
+# 128,564 Available One-Word .me Domains
 
-128,116 one-word .me names are free to register today. Cheapest first year $8.70 at Spaceship, renewal $15.53 there. 84 .me sales in the last 12 months, median $595.
+128,564 one-word .me names are free to register today. Cheapest first year $8.70 at Spaceship, renewal $15.53 there. 84 .me sales in the last 12 months, median $595.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 128,116 names at unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.json) • [.com list (27,911 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,997 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/me-oneword-domains/stargazers)
+**[See all 128,564 names at unique.domains/tld/me](https://unique.domains/tld/me?utm_source=github&utm_medium=referral&utm_campaign=repo_me_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/me-oneword-domains/raw/main/me.json) • [.com list (30,662 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (110,468 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/me-oneword-domains/stargazers)
 
 **How many one-word .me domains are still available?**
 
-128,116 of the 181,982 .me names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+128,564 of the 182,501 .me names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .me domain cost?**
 
@@ -58,8 +58,8 @@ The first 20 names of the file in alphabetical order.
 | adventurousness.me | available | $1.79          | $16.72        | low    | 15     |
 | adverticle.me      | available | $9.99          | $19.99        | low    | 10     |
 | affixation.me      | available | $10.98         | $23.98        | low    | 10     |
-| afterevent.me      | available | $9.99          | $19.99        | low    | 10     |
-| agenise.me         | available | $9.99          | $19.99        | low    | 7      |
+| afterevent.me      | available | $8.70          | $15.53        | low    | 10     |
+| agatization.me     | available | $10.98         | $23.98        | low    | 11     |
 
 ## What is in the data
 
